@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#g)"/>
+<circle cx="310" cy="70" r="90" fill="#ffffff" opacity="0.06"/>
+<path d="M90 200 Q200 60 310 200 Z" fill="#f59e0b" opacity="0.92"/>
+<path d="M110 196 Q200 90 290 196" fill="none" stroke="#1e1b4b" stroke-width="6" stroke-linecap="round" opacity="0.25"/>
+<circle cx="165" cy="165" r="10" fill="#fff" opacity="0.5"/><circle cx="210" cy="150" r="8" fill="#fff" opacity="0.45"/><circle cx="245" cy="172" r="9" fill="#fff" opacity="0.4"/>
+<text x="200" y="255" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="#fff">Carne Asada</text>
+</svg>
