@@ -2,7 +2,7 @@
 
 A small Node.js + Express + TypeScript API that shows how I build back ends that are safe to put on the public internet: server-side sessions and OpenID Connect single sign-on, role-based permissions, strict input validation, rate limiting, a locked-down CORS/CSP/HSTS setup, an orders and support-ticket API on SQLite, a WebSocket support chat, structured logs with secret redaction, and 43 tests.
 
-It is the back end for **[react-admin-dashboard](https://github.com/k9z7n7bnjg-cloud/react-admin-dashboard)**.
+It is the back end for **[react-admin-dashboard](https://github.com/laurore-dev/react-admin-dashboard)**.
 
 > **About this repo.** It's a clean-room "mini" version of patterns I use in production on [vanerxa.com](https://vanerxa.com) (my web studio's platform and admin dashboard) and on a multi-location restaurant ordering site. No code, data, endpoints or configuration from those systems is included. All demo data is fictional and uses `example.com` addresses.
 
@@ -45,7 +45,7 @@ Optional, to try single sign-on locally, start the bundled mock identity provide
 npm run mock-idp            # dev-only OIDC provider on http://127.0.0.1:4001
 ```
 
-Then start the [dashboard](https://github.com/k9z7n7bnjg-cloud/react-admin-dashboard) and open http://localhost:5173.
+Then start the [dashboard](https://github.com/laurore-dev/react-admin-dashboard) and open http://localhost:5173.
 
 Demo accounts (fictional, created on first boot, password `demo-password-123` from `.env.example`):
 
